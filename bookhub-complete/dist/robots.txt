@@ -1,0 +1,14 @@
+# robots.txt for BookHub
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /cart/
+Disallow: /login
+Disallow: /register
+
+# Sitemap
+Sitemap: https://bookhub.com/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 1
